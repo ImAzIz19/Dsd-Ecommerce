@@ -1,0 +1,21 @@
+20240716	11:56:24	20786afb-6503-4e01-9caa-894186243983	Error: Not allowed by CORS	OPTIONS	/	https://www.google.com
+20240716	11:56:24	0a01c3d9-8dec-4cc7-a820-ede8749565ea	Error: Not allowed by CORS	GET	/	https://www.google.com
+20240717	12:35:45	958defc1-094e-4fcc-9e5a-aadc8ba37eaf	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240717	12:35:48	0156e1fd-20dd-4979-bc27-37cd7c384da0	SyntaxError: Unexpected end of JSON input	GET	/products/	undefined
+20240717	12:35:57	513aa8e7-e4dd-460d-8114-cbaa4f141fe1	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240717	12:36:10	36b8de33-d3e3-4589-8ccd-b0feb3081190	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240717	12:36:29	0772da46-1d24-4e4e-9a26-aca9c41b7f4a	SyntaxError: Unexpected end of JSON input	GET	/products/	undefined
+20240717	12:36:47	8298ec61-651c-40fa-87f2-adf8ae06ae7b	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240717	12:36:52	c1ad0a6b-9c8d-4a9f-b5ad-4ed1bd667636	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240718	19:26:38	c578b2cd-efe5-4821-b236-08775d322b42	TypeError: Cannot read properties of undefined (reading 'username')	GET	/products/	undefined
+20240718	19:35:13	0c59620f-2e43-484d-9610-58db7a7ce1ee	SyntaxError: Unexpected end of JSON input	GET	/refresh/	undefined
+20240807	00:50:17	a36d8276-86a9-4751-a2ec-f214a749c722	SyntaxError: Expected double-quoted property name in JSON at position 43 (line 3 column 1)	POST	/auth	undefined
+20240816	12:26:13	46f2326b-1eb0-40e2-99fc-8948eeea85d8	SyntaxError: Unexpected end of JSON input	GET	/products/smartBox	undefined
+20240816	12:26:39	e5959ac6-1c07-47e8-96e1-d286d4e73466	SyntaxError: Unexpected end of JSON input	GET	/products/smartBox	undefined
+20240816	12:39:56	f1b1b924-dd34-4b89-a1ae-ed9eb9975529	SyntaxError: Unexpected end of JSON input	GET	/products/66b9e2e7f5c2226354705dda	undefined
+20240816	12:39:57	8d4e7bda-7df3-4588-80f1-5d7368c67fc3	SyntaxError: Unexpected end of JSON input	GET	/products/66b9e2e7f5c2226354705dda	undefined
+20240816	12:40:09	261ce5d5-d2cd-459d-a956-d643aeaeb9e3	SyntaxError: Unexpected end of JSON input	GET	/products/66b9e2e7f5c2226354705dda	undefined
+20240816	12:40:27	98c0e36b-5946-4c16-9488-7eee8b520bbf	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240816	12:40:45	5fa868db-ca41-4022-86c3-5abf9279fa36	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240816	12:42:22	039f028f-3d21-4112-bc74-cdfffde4dd14	SyntaxError: Unexpected end of JSON input	GET	/products	undefined
+20240816	12:42:34	ef709865-af00-4aef-8455-92ef2e378fc0	SyntaxError: Unexpected end of JSON input	GET	/products	undefined

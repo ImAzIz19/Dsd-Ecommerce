@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+:root {
+  --max-width: 100%;
+  --nav-width: 87%;
+}
+.paa{
+  padding-left: calc((var(--max-width) - var(--nav-width)) / 2);
+  padding-right: calc((var(--max-width) - var(--nav-width)) / 2);
+}
+.menuStyle{
+  @apply font-JosefinSans pr-7 text-navtext	text-main
+}
+.nav{
+  @apply hidden	lg:flex flex-wrap w-full pt-1	
+ 
+}
+.icons{
+  @apply gap-x-1.5 flex flex-wrap justify-end 	w-1/5 
+}
+.overflow-hidden{
+  background-color: rgb(194, 192, 192);
+}
+.sous-list{
+  @apply font-JosefinSans text-base	text-gray-500
+
+}
+.textinpute{
+  @apply w-1/2  h-2/5	 text-3xl font-JosefinSans p-4  font-bold border-b-4 
+}
+.textinpute::placeholder{
+ @apply text-3xl font-JosefinSans font-bold	 
+}
+.VisiteUsli{
+  @apply font-JosefinSans text-xl font-normal py-1	text-gray-500
+}
+li{
+  @apply text-white font-JosefinSans text-lg font-normal pb-2
+}
+.marqueheader{
+  @apply text-dddd text-[22px] md:text-[26px] font-JosefinSans font-bold
+}
+.marquepara{
+  @apply text-xl	lg:text-[22px] font-JosefinSans text-main leading-10
+}
+p{
+  @apply font-JosefinSans text-xl font-light pt-3	text-gray-500
+}
+option{
+  @apply font-JosefinSans
+}
+.selectbutton{
+ @apply text-gray-500 font-JosefinSans m-0 text-2xl font-extralight hover:bg-gray-300 hover:rounded-full py-1 px-3
+}
+.filter{
+  @apply text-gray-500 font-JosefinSans  text-sm w-full p-4 
+}
+.filter2{
+  @apply text-gray-500 font-JosefinSans  text-sm w-full p-4
+}
+
+.aaa{
+  @apply font-JosefinSans text-base font-normal
+}
+label{
+  @apply text-base w-full py-2 text-black font-JosefinSans
+}
+input{
+  @apply border-2 w-full p-2
+}
+input ::placeholder{
+  @apply p-2 font-JosefinSans 
+}
+.navStyle{
+  @apply font-JosefinSans pr-7 text-2xl font-semibold	text-main
+}
