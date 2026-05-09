@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dsd‑Project
 
 Welcome to **Dsd‑Project**, an e‑commerce web site built with a Node.js backend that connects to a MongoDB database. This repository serves as a starting point for developing a full‑stack solution.
@@ -104,3 +105,7 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 ---
 
 *Happy coding!*
+=======
+# Dsd-Ecommerce
+Dsd-Ecommerce is a full-stack e-commerce web application built with a modern frontend and backend architecture. It provides user authentication, product management, shopping cart functionality, and order processing, offering a complete online shopping experience.
+>>>>>>> e3570c86e35967c75e92a93013894b8043eda919
